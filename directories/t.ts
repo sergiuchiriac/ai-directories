@@ -208,4 +208,12 @@ export const directories: Directory[] = [
         "submission_experience": "Good",
         "pricing": "Free"
     },
+    {
+        "name": "TrustedTools.ai",
+        "link": "https://trustedtools.ai/",
+        "submission_link": "https://trustedtools.ai/submit-tool",
+        "domain_rating": 0,
+        "monthly_visits": 0,
+        "pricing": "Free"
+    },
 ]
