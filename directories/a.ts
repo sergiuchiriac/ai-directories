@@ -568,4 +568,13 @@ export const directories: Directory[] = [
         "submission_experience": "",
         "pricing": ""
     },
+    {
+        "name": "AI Jet",
+        "link": "https://aijet.cc/?ref=aidirectori.es",
+        "submission_link": "https://aijet.cc/submit?ref=aidirectori.es",
+        "domain_rating": 59,
+        "monthly_visits": 10000,
+        "submission_experience": "Good",
+        "pricing": "Free"
+    },
 ]
