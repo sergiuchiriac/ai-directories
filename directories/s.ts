@@ -218,6 +218,14 @@ export const directories: Directory[] = [
         "pricing": "Free"
     },
     {
+        "name": "Stepthrough AI Tools Directory",
+        "link": "https://ynteractive.com/content/ai-tools",
+        "submission_link": "https://ynteractive.com/content/ai-tools/submit",
+        "domain_rating": 15,
+        "monthly_visits": 0,
+        "pricing": "Free"
+    },
+    {
         "name": "Source Forge",
         "link": "https://sourceforge.net/?ref=aidirectori.es",
         "submission_link": "https://sourceforge.net/create/?ref=aidirectori.es",
