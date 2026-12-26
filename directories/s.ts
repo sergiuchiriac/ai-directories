@@ -221,7 +221,7 @@ export const directories: Directory[] = [
         "name": "Stepthrough AI Tools Directory",
         "link": "https://ynteractive.com/content/ai-tools",
         "submission_link": "https://ynteractive.com/content/ai-tools/submit",
-        "domain_rating": 15,
+        "domain_rating": 44,
         "monthly_visits": 0,
         "pricing": "Free"
     },
