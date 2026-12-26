@@ -37,4 +37,13 @@ export const directories: Directory[] = [
     "submission_experience": "Good",
     "pricing": "Free"
   },
+    {
+        "name": "MCPMails Open Directory",
+        "link": "https://mcpmails.com/directory?ref=aidirectori.es",
+        "submission_link": "https://mcpmails.com/directory/submit?ref=aidirectori.es",
+        "domain_rating": 0,
+        "monthly_visits": 0,
+        "submission_experience": "Good",
+        "pricing": "Free"
+    }
 ]
