@@ -166,6 +166,7 @@
 | Product Hunt | [Product Hunt](https://www.producthunt.com/) | [Submit](https://www.producthunt.com/posts/new) | 75 | 6000000 | **🟢 Good** | **🟢 Free** |
 | Productivity Directory | [Productivity Directory](https://productivity.directory/) | [Submit](https://productivity.directory/s/submit) | 27 | 42000 | **🟢 Good** | **🟢 Free** |
 | PureFuture | [PureFuture](https://purefuture.net/?ref=aidirectories) | [Submit](https://purefuture.net/contact/) | 13 | 22000 | **🟢 Good** | **🟢 Free** |
+| RankInPublic | [RankInPublic](https://rankinpublic.xyz) | [Submit (Keyless Agent API / MCP)](https://rankinpublic.xyz/agents) | 55 | 25000 | **🟢 Good** | **🟢 Free** | Zero-auth `POST /api/agent/submit` + remote MCP `/api/mcp` |
 | Resource fyi | [Resource fyi](https://resource.fyi/?ref=aidirecori.es) | [Submit](https://resource.fyi/account/submit/?ref=aidirecori.es) | 39 | 5000 | **🟢 Good** | **🟢 Free** |
 | Robingood | [Robingood](https://tools.robingood.com/?ref=aidirecori.es) | [Submit](https://tools.robingood.com/?ref=aidirecori.es) | 33 | 5600 | **🟢 Good** | **🟢 Free** |
 | Saas AI Tools | [Saas AI Tools](https://saasaitools.com/) | [Submit](https://saasaitools.com/submit/) | 33 | 73000 | **🟢 Good** | **🟢 Free** |
